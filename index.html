@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ARA 2875 · Historian · Old Trades</title><meta name="description" content="Hands, tools and workshops that built everyday life before factories.">
+<style>
+:root{--c:#9a3412;--soft:#ffedd5}*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:var(--soft);color:#1c1917}
+header{background:var(--c);color:#fff;padding:1.2rem}header h1{margin:.2rem 0;font-size:1.5rem}.icon{font-size:2.2rem}
+main{max-width:960px;margin:auto;padding:1rem;display:grid;gap:1rem}section{background:#fff;border-radius:14px;padding:1rem;box-shadow:0 2px 8px #0002}
+button,select,input,textarea{font:inherit;padding:.45rem .6rem;border-radius:8px;border:1px solid #a8a29e}button{background:var(--c);color:#fff;border:0;cursor:pointer;margin:.15rem}
+button.ghost{background:#fff;color:var(--c);border:1px solid var(--c)}button.done{opacity:.45}
+.card{border:1px solid #e7e5e4;border-radius:10px;padding:.7rem;margin:.5rem 0}label{display:block;margin:.4rem 0}
+textarea{width:100%;min-height:90px}footer{text-align:center;padding:1rem;color:#57534e}
+.layout1 section{border-left:6px solid var(--c)}.layout2 section{border-top:6px solid var(--c)}
+.layout3 main{max-width:760px}.layout3 section{border-radius:4px}.layout4 section{border:2px dashed var(--c)}
+.tl{border-left:4px solid var(--c);margin-left:.6rem;padding-left:1rem}.tl div{margin:.6rem 0}
+</style></head><body class="layout0">
+<header><div class="icon">🔨</div><h1 id="h1"></h1><p id="tag"></p>
+<label>🌐 <select id="lang"><option value="en">English</option><option value="pt">Português</option><option value="es">Español</option></select></label></header>
+<main>
+<section><h2 id="toolH"></h2><div id="tool" data-tool="oldtrades"></div></section>
+<section><h2 id="factsH"></h2><input id="q" type="search" style="width:100%"><div id="facts"></div></section>
+<section><h2 id="quizH"></h2><div id="quiz"></div><button id="check"></button> <strong id="score"></strong><div id="feedback"></div></section>
+<section><h2 id="notesH"></h2><textarea id="notes"></textarea><p id="saveNote"></p></section>
+</main><footer>ARA 2875 · <a href="https://allyxzs.github.io/ara2899/" id="home"></a></footer>
+<script>
+const D={"num": 2875, "role": 0, "theme": "oldtrades", "kind": "plan", "content": {"facts": [{"en": "In many medieval European towns, craft guilds set quality rules, prices and who could open a workshop.", "es": "En muchas ciudades medievales europeas, los gremios artesanales fijaban reglas de calidad, precios y quién podía abrir un taller.", "pt": "Em muitas cidades medievais europeias, as guildas de ofício definiam regras de qualidade, preços e quem podia abrir uma oficina."}, {"en": "An apprentice often lived with a master for years, learning by watching, helping and gradually doing harder tasks.", "es": "Un aprendiz a menudo vivía con un maestro durante años, aprendiendo al observar, ayudar y hacer poco a poco tareas más difíciles.", "pt": "Um aprendiz muitas vezes morava com um mestre por anos, aprendendo ao observar, ajudar e, aos poucos, fazer tarefas mais difíceis."}, {"en": "Before printing, scribes copied books by hand, so a single book could take weeks or months to produce.", "es": "Antes de la imprenta, los escribas copiaban libros a mano, por lo que un solo libro podía tardar semanas o meses en producirse.", "pt": "Antes da imprensa, escribas copiavam livros à mão, então um único livro podia levar semanas ou meses para ser produzido."}, {"en": "Blacksmiths made and repaired far more than horseshoes: tools, nails, hinges, plough parts and weapons.", "es": "Los herreros hacían y reparaban mucho más que herraduras: herramientas, clavos, bisagras, piezas de arado y armas.", "pt": "Ferreiros faziam e consertavam muito mais que ferraduras: ferramentas, pregos, dobradiças, peças de arado e armas."}, {"en": "Lamplighters walked set routes at dusk to light street lamps and returned at dawn to put them out.", "es": "Los faroleros recorrían rutas fijas al anochecer para encender las farolas y volvían al amanecer para apagarlas.", "pt": "Acendedores de lampiões percorriam rotas fixas ao entardecer para acender as luzes da rua e voltavam ao amanhecer para apagá-las."}, {"en": "Many surnames still preserve old trades, such as Smith, Baker, Miller and Cooper (a barrel maker) in English.", "es": "Muchos apellidos aún conservan oficios antiguos, como Herrero, Panadero, Molinero y Tonelero (quien hacía barriles) en español.", "pt": "Muitos sobrenomes ainda preservam ofícios antigos, como Ferreira, Padeiro, Moleiro e Tanoeiro (quem fazia barris) em português."}], "items": [{"detail": {"en": "About 3000 BC, trained scribes in ancient Egypt recorded taxes, stores and royal decrees in hieroglyphic and cursive scripts.", "es": "Hacia el 3000 a.C., escribas formados en el antiguo Egipto registraban impuestos, almacenes y decretos reales en escritura jeroglífica y cursiva.", "pt": "Por volta de 3000 a.C., escribas treinados no Egito antigo registravam impostos, estoques e decretos reais em escrita hieroglífica e cursiva."}, "name": {"en": "Egyptian scribe", "es": "Escriba egipcio", "pt": "Escriba egípcio"}, "year": -3000}, {"detail": {"en": "About 1268, Étienne Boileau compiled the Book of Trades, describing the rules of about a hundred Paris crafts.", "es": "Hacia 1268, Étienne Boileau compiló el Libro de los Oficios, que describía las reglas de unos cien oficios parisinos.", "pt": "Por volta de 1268, Étienne Boileau compilou o Livro dos Ofícios, descrevendo as regras de cerca de cem ofícios de Paris."}, "name": {"en": "Paris guild rules recorded", "es": "Reglas de los gremios de París registradas", "pt": "Regras das guildas de Paris registradas"}, "year": 1268}, {"detail": {"en": "About 1440, Johannes Gutenberg developed movable metal type in Mainz, creating new trades such as typesetter and pressman.", "es": "Hacia 1440, Johannes Gutenberg desarrolló tipos móviles de metal en Maguncia, creando nuevos oficios como cajista e impresor.", "pt": "Por volta de 1440, Johannes Gutenberg desenvolveu tipos móveis de metal em Mainz, criando novos ofícios como compositor e impressor."}, "name": {"en": "Movable-type typesetter", "es": "Cajista de tipos móviles", "pt": "Compositor de tipos móveis"}, "year": 1440}, {"detail": {"en": "In 1807, Pall Mall in London became an early street lit by gas lamps, which lamplighters lit and extinguished by hand.", "es": "En 1807, Pall Mall, en Londres, se convirtió en una de las primeras calles iluminadas con farolas de gas, encendidas y apagadas a mano.", "pt": "Em 1807, Pall Mall, em Londres, tornou-se uma das primeiras ruas iluminadas por lampiões a gás, acesos e apagados à mão."}, "name": {"en": "Gas lamplighter", "es": "Farolero de gas", "pt": "Acendedor de lampiões a gás"}, "year": 1807}, {"detail": {"en": "In 1878, Emma Nutt became the first woman telephone operator in the United States, connecting calls on a manual switchboard.", "es": "En 1878, Emma Nutt se convirtió en la primera mujer telefonista en Estados Unidos, conectando llamadas en una centralita manual.", "pt": "Em 1878, Emma Nutt tornou-se a primeira mulher telefonista nos Estados Unidos, conectando chamadas em uma mesa manual."}, "name": {"en": "Telephone operator", "es": "Telefonista", "pt": "Telefonista"}, "year": 1878}, {"detail": {"en": "About 1880, winter ice harvesting was a major trade in cold regions: blocks were cut from lakes, stored in sawdust and sold in summer.", "es": "Hacia 1880, la cosecha de hielo en invierno era un oficio importante en regiones frías: se cortaban bloques de lagos, se guardaban en aserrín y se vendían en verano.", "pt": "Por volta de 1880, a colheita de gelo no inverno era um grande ofício em regiões frias: blocos eram cortados de lagos, guardados em serragem e vendidos no verão."}, "name": {"en": "Ice cutter", "es": "Cortador de hielo", "pt": "Cortador de gelo"}, "year": 1880}], "name": {"en": "Old Trades", "es": "Oficios Antiguos", "pt": "Ofícios Antigos"}, "quiz": [{"answer": 0, "options": [{"en": "They regulated training, quality and workshops", "es": "Regulaban la formación, la calidad y los talleres", "pt": "Regulavam a formação, a qualidade e as oficinas"}, {"en": "They built railways between towns", "es": "Construían ferrocarriles entre ciudades", "pt": "Construíam ferrovias entre cidades"}, {"en": "They printed daily newspapers", "es": "Imprimían periódicos diarios", "pt": "Imprimiam jornais diários"}], "q": {"en": "What did medieval craft guilds mainly do?", "es": "¿Qué hacían principalmente los gremios artesanales medievales?", "pt": "O que as guildas medievais de ofício faziam principalmente?"}}, {"answer": 1, "options": [{"en": "Lamplighters", "es": "Faroleros", "pt": "Acendedores de lampiões"}, {"en": "Scribes", "es": "Escribas", "pt": "Escribas"}, {"en": "Telephone operators", "es": "Telefonistas", "pt": "Telefonistas"}], "q": {"en": "Who copied books by hand before printing spread?", "es": "¿Quién copiaba libros a mano antes de que se extendiera la imprenta?", "pt": "Quem copiava livros à mão antes de a imprensa se espalhar?"}}, {"answer": 2, "options": [{"en": "Shoes", "es": "Zapatos", "pt": "Sapatos"}, {"en": "Glass windows", "es": "Ventanas de vidrio", "pt": "Janelas de vidro"}, {"en": "Barrels", "es": "Barriles", "pt": "Barris"}], "q": {"en": "A cooper was a maker of what?", "es": "¿Un tonelero fabricaba qué?", "pt": "Um tanoeiro era fabricante de quê?"}}], "tagline": {"en": "Hands, tools and workshops that built everyday life before factories.", "es": "Manos, herramientas y talleres que construyeron la vida cotidiana antes de las fábricas.", "pt": "Mãos, ferramentas e oficinas que construíram o cotidiano antes das fábricas."}, "terms": [{"def": {"en": "An association of craftspeople that regulated training, quality and trade in a town.", "es": "Asociación de artesanos que regulaba la formación, la calidad y el comercio en una ciudad.", "pt": "Associação de artesãos que regulava a formação, a qualidade e o comércio em uma cidade."}, "term": {"en": "Guild", "es": "Gremio", "pt": "Guilda"}}, {"def": {"en": "A learner who works under a master for a set period to learn a trade.", "es": "Persona que aprende trabajando bajo un maestro durante un período definido para dominar un oficio.", "pt": "Quem aprende trabalhando sob um mestre por um período definido para dominar um ofício."}, "term": {"en": "Apprentice", "es": "Aprendiz", "pt": "Aprendiz"}}, {"def": {"en": "A trained worker who had finished apprenticeship but was not yet a master with a workshop.", "es": "Trabajador formado que había terminado el aprendizaje pero aún no era maestro con taller propio.", "pt": "Trabalhador treinado que concluiu o aprendizado, mas ainda não era mestre com oficina própria."}, "term": {"en": "Journeyman", "es": "Oficial", "pt": "Oficial"}}, {"def": {"en": "A workshop or hearth where metal is heated and shaped by hammering.", "es": "Taller u hogar donde el metal se calienta y se moldea a martillazos.", "pt": "Oficina ou fornalha onde o metal é aquecido e moldado com marteladas."}, "term": {"en": "Forge", "es": "Fragua", "pt": "Forja"}}]}, "str": {"en": {"facts": "History facts", "search": "Search facts…", "quiz": "Quiz", "score": "Score", "check": "Check answers", "tool": "Theme tool", "notes": "My notes", "fav": "Favorite", "save": "Saved locally in your browser.", "correct": "Correct!", "wrong": "Not quite.", "home": "Catalog hub", "timeline": "Timeline", "bce": "BCE", "ce": "CE", "clickOrder": "Click the entries from oldest to newest.", "reset": "Reset", "wellDone": "Perfect order!", "tryAgain": "Not yet — keep going.", "yearsBetween": "Years between the two selected entries:", "pickTwo": "Pick two entries", "add": "Add", "title": "Title", "year": "Year", "detail": "Detail", "records": "My records", "remove": "Remove", "plan": "My plan", "generate": "Generate", "result": "Result", "checklist": "Checklist", "layers": "Layers, youngest first — click in that order:", "distance": "Distance (km)", "speed": "Speed (km/day)", "days": "Estimated days:", "scaleCm": "Map distance (cm)", "scaleRatio": "Scale 1 :", "realKm": "Real distance (km):", "base": "Base side (m)", "height": "Height (m)", "volume": "Volume (m³):", "slope": "Slope angle (°):", "person": "Person", "parent": "Parent / ancestor", "tradition": "Tradition", "when": "When / occasion", "coin": "Coin / piece", "origin": "Origin", "story": "Story seed", "transcribe": "Copy the term exactly:", "verify": "Verify", "exact": "Exact copy!", "differs": "Different — compare letter by letter."}, "pt": {"facts": "Fatos históricos", "search": "Buscar fatos…", "quiz": "Quiz", "score": "Pontos", "check": "Conferir respostas", "tool": "Ferramenta do tema", "notes": "Minhas notas", "fav": "Favorito", "save": "Salvo localmente no seu navegador.", "correct": "Correto!", "wrong": "Não foi dessa vez.", "home": "Hub catálogo", "timeline": "Linha do tempo", "bce": "a.C.", "ce": "d.C.", "clickOrder": "Clique nas entradas da mais antiga para a mais recente.", "reset": "Reiniciar", "wellDone": "Ordem perfeita!", "tryAgain": "Ainda não — continue.", "yearsBetween": "Anos entre as duas entradas selecionadas:", "pickTwo": "Escolha duas entradas", "add": "Adicionar", "title": "Título", "year": "Ano", "detail": "Detalhe", "records": "Meus registros", "remove": "Remover", "plan": "Meu plano", "generate": "Gerar", "result": "Resultado", "checklist": "Checklist", "layers": "Camadas, da mais recente para a mais antiga — clique nessa ordem:", "distance": "Distância (km)", "speed": "Velocidade (km/dia)", "days": "Dias estimados:", "scaleCm": "Distância no mapa (cm)", "scaleRatio": "Escala 1 :", "realKm": "Distância real (km):", "base": "Lado da base (m)", "height": "Altura (m)", "volume": "Volume (m³):", "slope": "Ângulo de inclinação (°):", "person": "Pessoa", "parent": "Pai/mãe ou ancestral", "tradition": "Tradição", "when": "Quando / ocasião", "coin": "Moeda / peça", "origin": "Origem", "story": "Semente de história", "transcribe": "Copie o termo exatamente:", "verify": "Verificar", "exact": "Cópia exata!", "differs": "Diferente — compare letra a letra."}, "es": {"facts": "Datos históricos", "search": "Buscar datos…", "quiz": "Cuestionario", "score": "Puntos", "check": "Revisar respuestas", "tool": "Herramienta del tema", "notes": "Mis notas", "fav": "Favorito", "save": "Guardado localmente en tu navegador.", "correct": "¡Correcto!", "wrong": "No es esa.", "home": "Hub catálogo", "timeline": "Línea de tiempo", "bce": "a. C.", "ce": "d. C.", "clickOrder": "Haz clic en las entradas de la más antigua a la más reciente.", "reset": "Reiniciar", "wellDone": "¡Orden perfecto!", "tryAgain": "Todavía no — sigue.", "yearsBetween": "Años entre las dos entradas elegidas:", "pickTwo": "Elige dos entradas", "add": "Añadir", "title": "Título", "year": "Año", "detail": "Detalle", "records": "Mis registros", "remove": "Quitar", "plan": "Mi plan", "generate": "Generar", "result": "Resultado", "checklist": "Lista", "layers": "Capas, de la más reciente a la más antigua — haz clic en ese orden:", "distance": "Distancia (km)", "speed": "Velocidad (km/día)", "days": "Días estimados:", "scaleCm": "Distancia en el mapa (cm)", "scaleRatio": "Escala 1 :", "realKm": "Distancia real (km):", "base": "Lado de la base (m)", "height": "Altura (m)", "volume": "Volumen (m³):", "slope": "Ángulo de inclinación (°):", "person": "Persona", "parent": "Padre/madre o ancestro", "tradition": "Tradición", "when": "Cuándo / ocasión", "coin": "Moneda / pieza", "origin": "Origen", "story": "Semilla de historia", "transcribe": "Copia el término exactamente:", "verify": "Verificar", "exact": "¡Copia exacta!", "differs": "Diferente — compara letra a letra."}}, "toolTitle": {"en": "Guild apprentice checklist", "pt": "Checklist do aprendiz de ofício", "es": "Lista del aprendiz de oficio"}, "roleNames": {"en": "Historian", "pt": "Historiador", "es": "Historiador"}};
+const NS='ara2875:';
+let lang=localStorage.getItem(NS+'lang')||'en';
+const $=id=>document.getElementById(id);
+const S=()=>D.str[lang], C=()=>D.content;
+const fmtY=y=>y<0?Math.abs(y)+' '+S().bce:y+' '+S().ce;
+const escH=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+function timelineHTML(){return '<div class="tl">'+[...C().items].sort((a,b)=>a.year-b.year).map(i=>`<div><strong>${fmtY(i.year)}</strong> — ${escH(i.name[lang])}<br><small>${escH(i.detail[lang])}</small></div>`).join('')+'</div>'}
+function tool(){
+ const el=$('tool'), k=D.kind;
+ if(k==='timeline'){
+  const order=[...C().items.keys()].sort((a,b)=>C().items[a].year-C().items[b].year);
+  let picked=[];
+  el.innerHTML=`<p>${S().clickOrder}</p><div id="btns"></div><p id="msg"></p><button id="rst" class="ghost">${S().reset}</button>
+  <h3>${S().timeline}</h3>${timelineHTML()}
+  <h3>${S().pickTwo}</h3><select id="a">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select>
+  <select id="b">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select>
+  <p id="diff"></p>`;
+  const shuffled=[...C().items.keys()].sort(()=>0.5-Math.random());
+  const draw=()=>{$('btns').innerHTML=shuffled.map(x=>`<button data-x="${x}" class="${picked.includes(x)?'done':''}">${escH(C().items[x].name[lang])}</button>`).join('');
+   $('btns').querySelectorAll('button').forEach(b=>b.onclick=()=>{const x=+b.dataset.x;if(picked.includes(x))return;picked.push(x);
+    $('msg').textContent=picked.length<order.length?S().tryAgain:(JSON.stringify(picked)===JSON.stringify(order)?S().wellDone:S().tryAgain);draw()})};
+  draw();$('rst').onclick=()=>{picked=[];$('msg').textContent='';draw()};
+  const upd=()=>{$('diff').textContent=S().yearsBetween+' '+Math.abs(C().items[$('a').value].year-C().items[$('b').value].year)};
+  $('a').onchange=upd;$('b').onchange=upd;$('b').selectedIndex=C().items.length-1;upd();
+ }
+ else if(k==='plan'){
+  const done=JSON.parse(localStorage.getItem(NS+'plan')||'[]');
+  el.innerHTML=`<label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])} (${fmtY(i.year)})</option>`).join('')}</select></label>
+  <div class="card" id="selInfo"></div><h3>${S().checklist}</h3>`+
+  C().terms.map((t,x)=>`<label><input type="checkbox" class="ck" value="${x}" ${done.includes(x)?'checked':''}> <strong>${escH(t.term[lang])}</strong> — ${escH(t.def[lang])}</label>`).join('')+
+  `<button id="gen">${S().generate}</button><div class="card" id="out"></div>`;
+  const info=()=>{const i=C().items[$('sel').value];$('selInfo').innerHTML=`<strong>${escH(i.name[lang])}</strong> (${fmtY(i.year)})<br>${escH(i.detail[lang])}`};
+  $('sel').onchange=info;info();
+  el.querySelectorAll('.ck').forEach(x=>x.onchange=()=>localStorage.setItem(NS+'plan',JSON.stringify([...el.querySelectorAll('.ck:checked')].map(y=>+y.value))));
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const steps=[...el.querySelectorAll('.ck:checked')].map(y=>C().terms[y.value].term[lang]);
+   $('out').textContent=S().plan+': '+i.name[lang]+' ('+fmtY(i.year)+') — '+steps.join(' → ')};
+ }
+ else if(k==='log'){
+  el.innerHTML=`<label>${S().title} <input id="t1"></label><label>${S().year} <input id="t2" type="number"></label>
+  <label>${S().detail} <input id="t3"></label><button id="add">${S().add}</button><h3>${S().records}</h3><ul id="list"></ul>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const draw=()=>{const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   $('list').innerHTML=a.map((r,x)=>`<li><strong>${escH(r.t)}</strong> ${r.y?fmtY(+r.y):''} — ${escH(r.d)} <button data-rm="${x}" class="ghost">${S().remove}</button></li>`).join('');
+   $('list').querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{a.splice(+b.dataset.rm,1);localStorage.setItem(NS+'log',JSON.stringify(a));draw()})};
+  $('add').onclick=()=>{if(!$('t1').value.trim())return;const a=JSON.parse(localStorage.getItem(NS+'log')||'[]');
+   a.push({t:$('t1').value,y:$('t2').value,d:$('t3').value});localStorage.setItem(NS+'log',JSON.stringify(a));$('t1').value=$('t2').value=$('t3').value='';draw()};
+  draw();
+ }
+ else if(k==='scale'){
+  el.innerHTML=`<label>${S().scaleCm} <input id="cm" type="number" value="5" min="0" step="0.1"></label>
+  <label>${S().scaleRatio} <input id="ratio" type="number" value="1000000" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{$('out').textContent=S().realKm+' '+(($('cm').value*$('ratio').value)/100000).toLocaleString()};
+  $('cm').oninput=upd;$('ratio').oninput=upd;upd();
+ }
+ else if(k==='geometry'){
+  el.innerHTML=`<label>${S().base} <input id="base" type="number" value="230" min="1"></label>
+  <label>${S().height} <input id="h" type="number" value="147" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{const b=+$('base').value,h=+$('h').value;const vol=(b*b*h/3).toLocaleString(undefined,{maximumFractionDigits:0});
+   const ang=(Math.atan(h/(b/2))*180/Math.PI).toFixed(1);$('out').textContent=S().volume+' '+vol+' · '+S().slope+' '+ang};
+  $('base').oninput=upd;$('h').oninput=upd;upd();
+ }
+ else if(k==='voyage'){
+  el.innerHTML=`<label>${S().distance} <input id="dist" type="number" value="6000" min="0"></label>
+  <label>${S().speed} <input id="spd" type="number" value="150" min="1"></label><p id="out"></p>
+  <h3>${S().timeline}</h3>${timelineHTML()}`;
+  const upd=()=>{$('out').textContent=S().days+' '+Math.ceil($('dist').value/Math.max(1,$('spd').value))};
+  $('dist').oninput=upd;$('spd').oninput=upd;upd();
+ }
+ else if(k==='transcribe'){
+  const t=C().terms[Math.floor(Math.random()*C().terms.length)];
+  el.innerHTML=`<p>${S().transcribe}</p><div class="card"><strong id="target">${escH(t.term[lang])}</strong><br><small>${escH(t.def[lang])}</small></div>
+  <input id="inp" style="width:100%"><button id="ver">${S().verify}</button><p id="out"></p><h3>${S().timeline}</h3>${timelineHTML()}`;
+  $('ver').onclick=()=>{$('out').textContent=$('inp').value.trim()===t.term[lang]?S().exact:S().differs};
+ }
+ else if(k==='strata'){
+  const layers=[...C().items].sort((a,b)=>b.year-a.year);let picked=[];
+  el.innerHTML=`<p>${S().layers}</p><div id="btns"></div><p id="msg"></p><button id="rst" class="ghost">${S().reset}</button><h3>${S().timeline}</h3>${timelineHTML()}`;
+  const shuffled=[...layers].sort(()=>0.5-Math.random());
+  const draw=()=>{$('btns').innerHTML=shuffled.map(i=>`<button data-n="${escH(i.name.en)}" class="${picked.includes(i.name.en)?'done':''}">${escH(i.name[lang])}</button>`).join('');
+   $('btns').querySelectorAll('button').forEach(b=>b.onclick=()=>{if(picked.includes(b.dataset.n))return;picked.push(b.dataset.n);
+    const ok=JSON.stringify(picked)===JSON.stringify(layers.slice(0,picked.length).map(i=>i.name.en));
+    $('msg').textContent=picked.length===layers.length&&ok?S().wellDone:S().tryAgain;draw()})};
+  draw();$('rst').onclick=()=>{picked=[];$('msg').textContent='';draw()};
+ }
+ else if(k==='story'){
+  el.innerHTML=`<label>${S().title} <select id="sel">${C().items.map((i,x)=>`<option value="${x}">${escH(i.name[lang])}</option>`).join('')}</select></label>
+  <button id="gen">${S().generate}</button><div class="card" id="out"></div>`;
+  $('gen').onclick=()=>{const i=C().items[$('sel').value];const t=C().terms[Math.floor(Math.random()*C().terms.length)];
+   const f=C().facts[Math.floor(Math.random()*C().facts.length)][lang];
+   $('out').textContent=S().story+': '+i.name[lang]+' ('+fmtY(i.year)+'). '+i.detail[lang]+' '+t.term[lang]+': '+t.def[lang]+' '+f};
+ }
+}
+function render(){
+ document.documentElement.lang=lang==='pt'?'pt-BR':lang;$('lang').value=lang;
+ $('h1').textContent=`ARA ${D.num} · ${D.roleNames[lang]} · ${C().name[lang]}`;$('tag').textContent=C().tagline[lang];
+ $('toolH').textContent=S().tool+': '+D.toolTitle[lang];$('factsH').textContent=S().facts;$('q').placeholder=S().search;
+ $('quizH').textContent=S().quiz;$('check').textContent=S().check;$('notesH').textContent=S().notes;$('saveNote').textContent=S().save;$('home').textContent=S().home;
+ const favs=JSON.parse(localStorage.getItem(NS+'favs')||'[]');
+ const drawFacts=()=>{const q=$('q').value.toLowerCase();$('facts').innerHTML=C().facts.map((f,i)=>({f,i})).filter(x=>x.f[lang].toLowerCase().includes(q)).map(x=>`<div class="card">${escH(x.f[lang])} <button data-fav="${x.i}">${favs.includes(x.i)?'★':'☆'} ${S().fav}</button></div>`).join('');
+  $('facts').querySelectorAll('[data-fav]').forEach(b=>b.onclick=()=>{const i=+b.dataset.fav;const a=JSON.parse(localStorage.getItem(NS+'favs')||'[]');const j=a.indexOf(i);j<0?a.push(i):a.splice(j,1);localStorage.setItem(NS+'favs',JSON.stringify(a));render()})};
+ $('q').oninput=drawFacts;drawFacts();
+ $('quiz').innerHTML=C().quiz.map((qq,i)=>`<div class="card"><p>${escH(qq.q[lang])}</p>${qq.options.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"> ${escH(o[lang])}</label>`).join('')}</div>`).join('');
+ $('score').textContent=S().score+': '+(localStorage.getItem(NS+'score')||'0');
+ tool();
+}
+$('check').onclick=()=>{let sc=0;const fb=C().quiz.map((qq,i)=>{const sel=document.querySelector(`input[name=q${i}]:checked`);const ok=sel&&+sel.value===qq.answer;if(ok)sc++;return (i+1)+'. '+(ok?S().correct:S().wrong)});localStorage.setItem(NS+'score',sc);$('score').textContent=S().score+': '+sc+'/3';$('feedback').innerHTML=fb.join('<br>')};
+$('lang').onchange=e=>{lang=e.target.value;localStorage.setItem(NS+'lang',lang);render()};
+$('notes').value=localStorage.getItem(NS+'notes')||'';$('notes').oninput=e=>localStorage.setItem(NS+'notes',e.target.value);
+render();
+</script></body></html>

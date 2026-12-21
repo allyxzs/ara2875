@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Local notes and exports (local-first agent data)
+*.local.md
+exports/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Logs
+*.log
+
+
+
+
+
+
+
+
+
+
+
